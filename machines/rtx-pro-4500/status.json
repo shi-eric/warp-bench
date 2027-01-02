@@ -1,6 +1,6 @@
 {
   "backfill": 2,
-  "free_gb": 197.2,
+  "free_gb": 196.9,
   "fs_errors": 0,
   "gapfill": {
     "commits": 641,
@@ -12,8 +12,8 @@
   "oom": 0,
   "problem": null,
   "problem_since": null,
-  "queue": 50,
-  "updated": "2027-01-02T08:18:54Z",
+  "queue": 47,
+  "updated": "2027-01-02T12:51:58Z",
   "versions": {
     "asv": "0.6.5",
     "cuda": "13.4",
